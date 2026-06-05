@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+
+.input {
+  width: 300px;
+  padding: 10px;
+}
+
+.button {
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+#answer {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
